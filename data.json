@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15 18:45",
+  "updated": "2026-12-16 14:28",
   "data_date": "2026-12-15",
   "scanned": 30,
   "passed": 2,
@@ -24,7 +24,7 @@
    ],
    "yoy_avg": 333.9,
    "avg_vol": 3944,
-   "buy5": 37.43,
+   "buy5": 39.85,
    "buy5_prev": 10.8,
    "quadrant": 1,
    "pe": 45.27,
